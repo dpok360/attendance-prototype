@@ -4,6 +4,7 @@
     "slug": "nepathya-mobile-app",
     "version": "1.0.0",
     "orientation": "portrait",
+    "scheme": "nepathya",
     "icon": "./assets/images/nepathyaapplgog.png",
     "userInterfaceStyle": "light",
     "splash": {

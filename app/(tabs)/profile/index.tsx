@@ -1,8 +1,8 @@
-import {View} from "react-native";
+import {Text, View} from "react-native";
 
  const Profile = () => {
     return <View>
-        This is Classes Page
+      <Text> This is Profile Page</Text>
     </View>
 }
 export default Profile

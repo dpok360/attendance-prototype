@@ -1,6 +1,5 @@
 import {Stack, router} from "expo-router";
 import {Pressable, View} from "react-native";
-import {Octicons} from "@expo/vector-icons";
 
 function StackLayout() {
     return (
@@ -11,7 +10,7 @@ function StackLayout() {
                         <View
                             style={{
                                 flex: 1,
-                                backgroundColor: "#d2f4f9",
+                                // backgroundColor: "#d2f4f9",
                             }}
                         />
                     );
@@ -25,16 +24,15 @@ function StackLayout() {
                     <View style={{flexDirection: "row", gap: 20}}>
                         <Pressable
                             onPress={() => {
-                                router.push("/Attendance");
+                                router.push("/attendance");
                             }}
                         >
-                            <Octicons name="bell" size={24}/>
                         </Pressable>
                     </View>
                 ),
             }}
         >
-            <Stack.Screen name="index" options={{title: "Attendance"}}/>
+            <Stack.Screen name="index" options={{title: "Attendance" , headerShown: false}} />
         </Stack>
     );
 }

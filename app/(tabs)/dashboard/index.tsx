@@ -1,8 +1,8 @@
-import {View} from "react-native";
+import {Text, View} from "react-native";
 
  const Dashboard = () => {
     return <View>
-        This is Dashboard Page
+       <Text> This is Dashboard Page</Text>
     </View>
 }
 export default Dashboard

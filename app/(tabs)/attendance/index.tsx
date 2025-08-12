@@ -1,8 +1,8 @@
-import {View} from "react-native";
+import {Text, View} from "react-native";
 
  const Attendance = () => {
     return <View>
-        This is Attendance Page
+       <Text>This is Attendance Page</Text>
     </View>
 }
 export default Attendance;

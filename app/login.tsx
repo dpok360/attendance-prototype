@@ -7,7 +7,7 @@ import TopImage from "../assets/svg/icons/nepathya-login.svg";
 import {useRouter} from "expo-router";
 
 const SCREEN_WIDTH = Dimensions.get("window").width;
-const SVG_HEIGHT = SCREEN_WIDTH * (9 / 16);
+const SVG_HEIGHT = SCREEN_WIDTH * (9.8 / 16);
 
 const Login=()=> {
     const [email, setEmail] = useState("");
